@@ -7,7 +7,7 @@
     "dev": "vite --host 127.0.0.1 --port 4173",
     "build": "tsc --noEmit && vite build && node scripts/check-banned-words.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
-    "test": "vitest run && npm run build"
+    "test": "vitest run && npm run build && node scripts/check-visibility.mjs"
   },
   "dependencies": {
     "react": "19.1.0",
@@ -19,6 +19,8 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^5.1.2",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0",
     "typescript": "^5",
     "vite": "^7.3.8",
     "vitest": "^3.2.4"
