@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>HaiHimmat — public listing board</title>
     <meta name="description" content="Hai himmat? HaiHimmat is a public listing board. Rank follows the listing total. Sample data only. Payments are not open." />
     <meta property="og:type" content="website" />
@@ -34,6 +34,25 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main class="page landing">
+        <section class="hero glass">
+          <p class="kicker">Hai himmat?</p>
+          <h1>Your listing, ranked by total.</h1>
+          <p class="lede">HaiHimmat is a public listing board. Rank follows the listing total. This preview uses fictional sample data. Payments are not open.</p>
+        </section>
+        <section class="section glass card">
+          <h2>Pricing and rules</h2>
+          <ul class="rules">
+            <li>Minimum add amount ₹49. Single add cap ₹10,000.</li>
+            <li>Rank uses the listing total. Equal totals keep the earlier timestamp ahead.</li>
+            <li>The fee buys the listing only. A change in rank returns nothing of value.</li>
+            <li>Payers confirm they are 18 or older and accept the draft terms before the pay step.</li>
+            <li>Payments are not open in this preview.</li>
+          </ul>
+        </section>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
