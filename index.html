@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HaiHimmat — public listing board</title>
+    <meta name="description" content="Hai himmat? HaiHimmat is a public listing board. Rank follows the listing total. Sample data only. Payments are not open." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HaiHimmat" />
+    <meta property="og:title" content="HaiHimmat — Hai himmat?" />
+    <meta property="og:description" content="Public listing board. Rank follows the listing total. Sample data only. Payments are not open." />
+    <meta property="og:image" content="https://sahilsdevelopment.github.io/haihimmat/og-image.png" />
+    <meta property="og:url" content="https://sahilsdevelopment.github.io/haihimmat/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HaiHimmat — Hai himmat?" />
+    <meta name="twitter:description" content="Public listing board. Rank follows the listing total. Sample data only. Payments are not open." />
+    <meta name="twitter:image" content="https://sahilsdevelopment.github.io/haihimmat/og-image.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#24357f" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("haihimmat.theme");
+          var theme = saved === "light" || saved === "dark"
+            ? saved
+            : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

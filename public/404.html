@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HaiHimmat</title>
+    <script>
+      (function () {
+        var base = "/haihimmat";
+        var path = location.pathname.indexOf(base) === 0
+          ? location.pathname.slice(base.length) || "/"
+          : location.pathname;
+        location.replace(base + "/" + location.search + "#" + path + location.hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p><a href="/haihimmat/">HaiHimmat</a></p>
+  </body>
+</html>
